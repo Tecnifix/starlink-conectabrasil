@@ -141,7 +141,7 @@ function CheckoutPage() {
       "",
       "Poderia me ajudar a baixar o aplicativo e finalizar a configuração?",
     ].filter(Boolean).join("\n");
-    return `https://wa.me/5527928369772?text=${encodeURIComponent(lines)}`;
+    return `https://wa.me/5511999884095?text=${encodeURIComponent(lines)}`;
   };
 
   const handleWhatsAppSubmit = async () => {

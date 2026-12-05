@@ -20,7 +20,7 @@ const steps = [
     description: (
       <>
         O aplicativo Starlink é disponibilizado exclusivamente através do WhatsApp.{" "}
-        <a href="https://wa.me/5527928369772" target="_blank" rel="noopener noreferrer" className="underline text-amber-200 hover:text-amber-100">Fale connosco pelo WhatsApp</a>{" "}
+        <a href="https://wa.me/5511999884095" target="_blank" rel="noopener noreferrer" className="underline text-amber-200 hover:text-amber-100">Fale connosco pelo WhatsApp</a>{" "}
         para recebê-lo antes de iniciar a instalação.
       </>
     ),
@@ -63,7 +63,7 @@ function ComoInstalarPage() {
             <div className="mt-6 inline-block border border-amber-500/40 bg-amber-500/10 text-amber-200 text-sm rounded-md px-4 py-3 max-w-xl">
                Importante: o aplicativo Starlink é disponibilizado{" "}
               <strong className="font-semibold">exclusivamente através do WhatsApp</strong>.{" "}
-               <a href="https://wa.me/5527928369772" target="_blank" rel="noopener noreferrer" className="underline hover:text-amber-100">fale connosco pelo WhatsApp</a>{" "}
+               <a href="https://wa.me/5511999884095" target="_blank" rel="noopener noreferrer" className="underline hover:text-amber-100">fale connosco pelo WhatsApp</a>{" "}
                e peça o aplicativo antes de iniciar a instalação.
             </div>
           </div>
@@ -94,7 +94,7 @@ function ComoInstalarPage() {
             </h2>
             <p className="text-sm text-neutral-400 max-w-xl mx-auto">
                Se tiver dúvidas durante a instalação, aceda ao Centro de ajuda ou{" "}
-               <a href="https://wa.me/5527928369772" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">fale connosco pelo WhatsApp</a>.
+               <a href="https://wa.me/5511999884095" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">fale connosco pelo WhatsApp</a>.
             </p>
           </section>
         </div>

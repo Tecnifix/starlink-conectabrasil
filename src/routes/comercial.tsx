@@ -48,7 +48,7 @@ function Hero() {
           A partir de R$ 245/mês, com um custo de R$ 3.407 pelo equipamento.
         </p>
         <p className="text-white mt-8 text-base md:text-lg">
-          <a href="https://wa.me/5527928369772" target="_blank" rel="noopener noreferrer" className="underline">Contacte a nossa equipa</a> ou consulte o{" "}
+          <a href="https://wa.me/5511999884095" target="_blank" rel="noopener noreferrer" className="underline">Contacte a nossa equipa</a> ou consulte o{" "}
           <a href="#" className="underline">Guia do Comprador</a>.
         </p>
       </div>

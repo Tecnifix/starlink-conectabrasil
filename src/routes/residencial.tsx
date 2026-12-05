@@ -112,8 +112,8 @@ function ResidencialPage() {
 
           <p className="mt-8 text-sm">
             Comece abaixo ou ligue para{" "}
-            <a href="tel:+5527928369772" className="font-medium underline">
-              +55 27 92836-9772
+            <a href="tel:+5511999884095" className="font-medium underline">
+              +55 11 99988-4095
             </a>
           </p>
           <div className="mt-10 max-w-md mx-auto text-left">
@@ -229,7 +229,7 @@ function ResidencialPage() {
             EXIBIR TODOS OS PLANOS
           </Link>
           <a
-            href="https://wa.me/5527928369772"
+            href="https://wa.me/5511999884095"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-2 bg-white text-black rounded-full text-xs tracking-widest hover:bg-white/90 transition"
@@ -265,7 +265,7 @@ function ResidencialPage() {
             <a href="#specs" className="hover:opacity-70">ESPECIFICAÇÕES</a>
             <a href="#faq" className="hover:opacity-70">PERGUNTAS FREQUENTES</a>
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-2 border border-white/40 rounded-full hover:bg-white/10 transition"
@@ -287,7 +287,7 @@ function ResidencialPage() {
               Com o Residencial Max, tem direito a uma Starlink Mini gratuita com planos flexíveis e desconto para viagens, campismo, embarcações, caravanas e muito mais, em mais de 150 mercados.
             </p>
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex px-8 py-2 border border-white/60 rounded-full text-xs tracking-widest hover:bg-white/10 transition"
@@ -309,7 +309,7 @@ function ResidencialPage() {
               Receba uma Starlink Mini gratuita para um membro da sua família ou uma segunda propriedade e obtenha 15% de desconto em dois planos Residenciais.
             </p>
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex px-8 py-2 border border-white/60 rounded-full text-xs tracking-widest hover:bg-white/10 transition"
@@ -334,7 +334,7 @@ function ResidencialPage() {
               Inclui um router Wi-Fi integrado, consumo de energia reduzido, alimentação por corrente contínua (CC) e <strong>velocidades de transferência superiores a 200 Mbps.</strong>
             </p>
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               className="mt-6 inline-flex items-center gap-2 text-xs tracking-widest hover:opacity-70"
             >
               VER ESPECIFICAÇÕES ›
@@ -368,7 +368,7 @@ function ResidencialPage() {
           Experimente a Starlink por 30 dias e, se o serviço não for satisfatório, receba reembolso total.
         </p>
         <a
-          href="https://wa.me/5527928369772"
+          href="https://wa.me/5511999884095"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 inline-flex px-10 py-3 bg-white text-black rounded-full text-sm tracking-widest hover:bg-white/90 transition"

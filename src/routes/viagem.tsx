@@ -78,7 +78,7 @@ function ViagemPage() {
               Para uso em viagens frequentes ou longas em alto-mar, conheça a Starlink Marítima.
             </p>
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex px-8 py-2 border border-white/40 rounded-full text-xs tracking-widest hover:bg-white/10 transition"
@@ -100,7 +100,7 @@ function ViagemPage() {
               O uso em movimento é possível com os planos Viagem em áreas selecionadas.
             </p>
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex px-8 py-2 border border-white/60 rounded-full text-xs tracking-widest hover:bg-white/10 transition"

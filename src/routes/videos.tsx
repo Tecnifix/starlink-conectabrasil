@@ -155,7 +155,7 @@ function VideosPage() {
           <p className="text-white/70 mt-4 text-sm md:text-base">
             Veja os vídeos para saber mais sobre a sua Starlink. Aceda ao{" "}
             <a
-              href="https://wa.me/5527928369772"
+              href="https://wa.me/5511999884095"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white font-medium underline"

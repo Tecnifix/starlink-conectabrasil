@@ -80,7 +80,7 @@ function LoginPage() {
               {helpOpen && (
                 <p className="mt-4 text-sm text-neutral-400">
                    Contacte o suporte da Starlink através do{" "}
-                  <a href="https://wa.me/5527928369772" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">WhatsApp</a>{" "}
+                  <a href="https://wa.me/5511999884095" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">WhatsApp</a>{" "}
                   para receber ajuda com sua conta.
                 </p>
               )}

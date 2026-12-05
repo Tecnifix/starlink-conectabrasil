@@ -214,7 +214,7 @@ function Plans() {
                   CONTRATAR AGORA
                 </Link>
                 <a
-                  href="https://wa.me/5527928369772"
+                  href="https://wa.me/5511999884095"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-3 border border-white/30 text-white rounded-full font-medium text-sm hover:bg-white/10 transition text-center"
@@ -275,7 +275,7 @@ function Plans() {
                   Contratar agora
                 </Link>
                 <a
-                  href="https://wa.me/5527928369772"
+                  href="https://wa.me/5511999884095"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full text-center px-5 py-2.5 border border-white/30 text-white rounded-full font-medium text-sm hover:bg-white/10 transition"

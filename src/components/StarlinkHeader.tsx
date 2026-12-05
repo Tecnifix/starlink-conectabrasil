@@ -31,13 +31,13 @@ export function StarlinkHeader() {
       <div className="absolute top-0 left-0 right-0 z-[60] bg-black/60 backdrop-blur-sm border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-2 flex items-center justify-end gap-2">
           <a
-            href="https://wa.me/5527928369772"
+            href="https://wa.me/5511999884095"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-white/80 hover:text-white text-xs transition"
           >
             <Phone className="w-3.5 h-3.5" />
-            <span>+55 27 92836-9772</span>
+            <span>+55 11 99988-4095</span>
           </a>
         </div>
       </div>

@@ -14,7 +14,7 @@ export function StarlinkFooter() {
           <h4 className="text-white font-medium mb-4">Suporte</h4>
           <ul className="space-y-2 text-white/60">
             <li><a href="#" className="hover:text-white">Centro de ajuda</a></li>
-            <li><a href="https://wa.me/5527928369772" target="_blank" rel="noopener noreferrer" className="hover:text-white">Contacto</a></li>
+            <li><a href="https://wa.me/5511999884095" target="_blank" rel="noopener noreferrer" className="hover:text-white">Contacto</a></li>
             <li><a href="#" className="hover:text-white">Especificações</a></li>
           </ul>
         </div>
